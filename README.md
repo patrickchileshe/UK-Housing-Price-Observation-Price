@@ -21,7 +21,7 @@ Sales volume over time Sales volume
 
 Searchable filter across hundreds of areas
 
-<img src="Screenshot 2026-12-02 004709.png" width="260">
+<img src="Screenshot 2026-12-02 004709.png" width="1080" height="720">
 <img src="Screenshot 2026-12-02 004726.png" width="1080" height="720">
 Key findings
 
