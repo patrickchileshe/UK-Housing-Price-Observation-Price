@@ -22,7 +22,7 @@ Sales volume over time Sales volume
 Searchable filter across hundreds of areas
 
 <img src="Screenshot 2026-12-02 004709.png" width="260">
-<img src="Screenshot 2026-12-02 004726.png" width="260">
+<img src="Screenshot 2026-12-02 004726.png" width="1080" height="720">
 Key findings
 
 Based on the selection shown in the screenshots (Birmingham, Coventry, Greater Manchester, Isle of Wight, Newcastle upon Tyne and Oxford), with data to September 2026:
