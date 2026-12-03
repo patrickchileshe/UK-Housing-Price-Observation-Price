@@ -1,4 +1,4 @@
-UK House Price Dashboard
+##UK House Price Dashboard
 
 An interactive dashboard exploring UK house prices by region and local authority, built with Python and Streamlit using the official UK House Price Index.
 
@@ -6,7 +6,7 @@ Live demo: add your Streamlit Community Cloud link here
 
 Dashboard overview
 
-Features
+##Features
 Filter by region or local authority and by date range
 Headline figures: highest and lowest average price, and fastest growth in the selected period
 Line chart of average house price over time
@@ -46,14 +46,11 @@ python -m streamlit run app.py
 
 The app opens at http://localhost:8501.
 
-Data
+##Data
 
 Source: HM Land Registry / ONS UK House Price Index, published on GOV.UK. Check the licence and attribution requirements on the download page and credit the source in any public use. The data file is large, so it is not stored in this repository (see .gitignore).
 
-Technical notes
-The source CSV is Windows-1252 encoded (it contains the £ sign), so the loader tries UTF-8 first and falls back to other encodings.
-Dates are in UK day/month/year format and are parsed accordingly.
-Data loading is cached so filters respond quickly.
+
 Limitations
 The area list mixes countries, regions and local authorities, so comparing them directly can be misleading.
 Different areas start at different dates. "Growth" is measured from each area's first date in the selected range, so set a common start date for fair comparison.
